@@ -1,0 +1,23 @@
+<main class="section">
+  <div class="container">
+    <div class="project-details">
+
+      @if(project){
+      <h1 class="title-1">{{project.title}}</h1>
+      <img [src]="project.imagesBig" [alt]="project.title" class="project-details__cover">
+
+      @if(project.skills){
+      <div class="project-details__desc">
+        <p>{{project.skills}}</p>
+      </div>
+      }
+
+      <a href="{{project.gitHubLink}}" class="btn-outline">
+        <img src="./img/icons/gitHub-black.svg" alt="">
+        GitHub repo
+      </a>
+      }
+
+    </div>
+  </div>
+</main>

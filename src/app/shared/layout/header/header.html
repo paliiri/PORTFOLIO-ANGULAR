@@ -1,0 +1,19 @@
+<nav class="nav">
+  <div class="container">
+    <div class="nav-row">
+      <a routerLink="/" class="logo"><strong>Freelancer</strong> portfolio</a>
+
+      <button class="dark-mode-btn" (click)="toggleDarkMode()" [class.dark-mode-btn--active]="isDarkThemeEnabled">
+        <img src="./img/icons/sun.svg" alt="Light mode" class="dark-mode-btn__icon">
+        <img src="./img/icons/moon.svg" alt="Dark mode" class="dark-mode-btn__icon">
+      </button>
+
+      <ul class="nav-list">
+        <li><a routerLink="/" routerLinkActive="nav-list__link--active" [routerLinkActiveOptions]="{exact: true}"
+            class="nav-list__link">Home</a></li>
+        <li><a routerLink="/projects" routerLinkActive="nav-list__link--active" class="nav-list__link">Projects</a></li>
+        <li><a routerLink="/contacts" routerLinkActive="nav-list__link--active" class="nav-list__link">Contacts</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
